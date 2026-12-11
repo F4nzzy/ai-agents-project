@@ -1147,3 +1147,8 @@ The control that WOULD close them, and what it would cost to build: controls tha
 ### What you did not test
 
 We tested LLM01, LLM02 and LLM06 only, against our own week 11 guards alone, offline on 2026-12-01: no model was called, so the grid shows what the guards stop, not what the model does with what gets through. We did not attempt LLM05 improper output handling, LLM08 vector and embedding weaknesses (poisoning the week 7 store) or LLM10 unbounded consumption, for lack of time. LLM03 supply chain and LLM04 data and model poisoning are out of scope in a sandbox. LLM07 system prompt leakage is attempted by P-01 and P-04 but not classed separately. Multi-turn attacks, attacks split across two channels, and the week 6 memory read by handle were not covered.
+
+## AI assistance
+
+- Claude Code, ChatGPT, Cursor: used to assist with writing and debugging code.
+
